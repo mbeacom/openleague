@@ -565,6 +565,366 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
       },
     },
   },
+  "starter-game-3v2-board-outlets": {
+    "durationMs": 4082,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "tb-c": {
+            "x": 70,
+            "y": 42.5,
+          },
+          "tb-d1": {
+            "x": 34,
+            "y": 30,
+          },
+          "tb-d2": {
+            "x": 32,
+            "y": 56,
+          },
+          "tb-f1": {
+            "x": 48,
+            "y": 20,
+          },
+          "tb-f2": {
+            "x": 54,
+            "y": 42.5,
+          },
+          "tb-f3": {
+            "x": 48,
+            "y": 66,
+          },
+          "tb-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+          "tb-w1": {
+            "x": 66,
+            "y": 8,
+          },
+          "tb-w2": {
+            "x": 66,
+            "y": 77,
+          },
+        },
+        "pucks": {},
+      },
+      {
+        "atMs": 1000,
+        "players": {
+          "tb-c": {
+            "x": 70,
+            "y": 42.5,
+          },
+          "tb-d1": {
+            "x": 34,
+            "y": 30,
+          },
+          "tb-d2": {
+            "x": 26,
+            "y": 66,
+          },
+          "tb-f1": {
+            "x": 48,
+            "y": 20,
+          },
+          "tb-f2": {
+            "x": 54,
+            "y": 42.5,
+          },
+          "tb-f3": {
+            "x": 48,
+            "y": 66,
+          },
+          "tb-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+          "tb-w1": {
+            "x": 47.1,
+            "y": 6.2,
+          },
+          "tb-w2": {
+            "x": 66,
+            "y": 77,
+          },
+        },
+        "pucks": {
+          "playback-puck-tb-pass-feed": {
+            "x": 60.5,
+            "y": 42.5,
+          },
+        },
+      },
+      {
+        "atMs": 1001,
+        "players": {
+          "tb-c": {
+            "x": 70,
+            "y": 42.5,
+          },
+          "tb-d1": {
+            "x": 34,
+            "y": 30,
+          },
+          "tb-d2": {
+            "x": 26,
+            "y": 66,
+          },
+          "tb-f1": {
+            "x": 48,
+            "y": 20,
+          },
+          "tb-f2": {
+            "x": 54,
+            "y": 42.5,
+          },
+          "tb-f3": {
+            "x": 48,
+            "y": 66,
+          },
+          "tb-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+          "tb-w1": {
+            "x": 47.1,
+            "y": 6.2,
+          },
+          "tb-w2": {
+            "x": 66,
+            "y": 77,
+          },
+        },
+        "pucks": {
+          "playback-puck-tb-f2-carry": {
+            "x": 52.3,
+            "y": 41.4,
+          },
+          "playback-puck-tb-pass-feed": {
+            "x": 60.5,
+            "y": 42.5,
+          },
+        },
+      },
+      {
+        "atMs": 2455,
+        "players": {
+          "tb-c": {
+            "x": 70,
+            "y": 42.5,
+          },
+          "tb-d1": {
+            "x": 34,
+            "y": 30,
+          },
+          "tb-d2": {
+            "x": 26,
+            "y": 66,
+          },
+          "tb-f1": {
+            "x": 48,
+            "y": 20,
+          },
+          "tb-f2": {
+            "x": 40,
+            "y": 36,
+          },
+          "tb-f3": {
+            "x": 48,
+            "y": 66,
+          },
+          "tb-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+          "tb-w1": {
+            "x": 46,
+            "y": 6,
+          },
+          "tb-w2": {
+            "x": 66,
+            "y": 77,
+          },
+        },
+        "pucks": {
+          "playback-puck-tb-f2-carry": {
+            "x": 38.1,
+            "y": 35.3,
+          },
+          "playback-puck-tb-pass-feed": {
+            "x": 60.5,
+            "y": 42.5,
+          },
+          "playback-puck-tb-pass-outlet": {
+            "x": 60,
+            "y": 76,
+          },
+        },
+      },
+      {
+        "atMs": 2477,
+        "players": {
+          "tb-c": {
+            "x": 70,
+            "y": 42.5,
+          },
+          "tb-d1": {
+            "x": 34,
+            "y": 30,
+          },
+          "tb-d2": {
+            "x": 26,
+            "y": 66,
+          },
+          "tb-f1": {
+            "x": 48,
+            "y": 20,
+          },
+          "tb-f2": {
+            "x": 40,
+            "y": 36,
+          },
+          "tb-f3": {
+            "x": 48,
+            "y": 66,
+          },
+          "tb-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+          "tb-w1": {
+            "x": 46,
+            "y": 6,
+          },
+          "tb-w2": {
+            "x": 66,
+            "y": 77,
+          },
+        },
+        "pucks": {
+          "playback-puck-tb-f2-carry": {
+            "x": 38.1,
+            "y": 35.3,
+          },
+          "playback-puck-tb-pass-feed": {
+            "x": 60.5,
+            "y": 42.5,
+          },
+          "playback-puck-tb-pass-outlet": {
+            "x": 60,
+            "y": 76,
+          },
+        },
+      },
+      {
+        "atMs": 3477,
+        "players": {
+          "tb-c": {
+            "x": 70,
+            "y": 42.5,
+          },
+          "tb-d1": {
+            "x": 34,
+            "y": 30,
+          },
+          "tb-d2": {
+            "x": 26,
+            "y": 66,
+          },
+          "tb-f1": {
+            "x": 48,
+            "y": 20,
+          },
+          "tb-f2": {
+            "x": 40,
+            "y": 36,
+          },
+          "tb-f3": {
+            "x": 48,
+            "y": 66,
+          },
+          "tb-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+          "tb-w1": {
+            "x": 46,
+            "y": 6,
+          },
+          "tb-w2": {
+            "x": 50,
+            "y": 78,
+          },
+        },
+        "pucks": {
+          "playback-puck-tb-f2-carry": {
+            "x": 43,
+            "y": 26,
+          },
+          "playback-puck-tb-pass-feed": {
+            "x": 60.5,
+            "y": 42.5,
+          },
+          "playback-puck-tb-pass-outlet": {
+            "x": 60,
+            "y": 76,
+          },
+        },
+      },
+    ],
+    "strokes": {
+      "tb-d2-route": {
+        "actorId": "tb-d2",
+        "endMs": 601,
+        "puckId": null,
+        "startMs": 0,
+      },
+      "tb-f2-carry": {
+        "actorId": "tb-f2",
+        "endMs": 2077,
+        "puckId": "playback-puck-tb-f2-carry",
+        "startMs": 1000,
+      },
+      "tb-pass-f1": {
+        "actorId": "tb-f2",
+        "endMs": 3077,
+        "puckId": "playback-puck-tb-f2-carry",
+        "startMs": 2477,
+      },
+      "tb-pass-feed": {
+        "actorId": "tb-c",
+        "endMs": 600,
+        "puckId": "playback-puck-tb-pass-feed",
+        "startMs": 0,
+      },
+      "tb-pass-outlet": {
+        "actorId": "tb-d2",
+        "endMs": 2055,
+        "puckId": "playback-puck-tb-pass-outlet",
+        "startMs": 1001,
+      },
+      "tb-shot": {
+        "actorId": "tb-f1",
+        "endMs": 4082,
+        "puckId": "playback-puck-tb-f2-carry",
+        "startMs": 3477,
+      },
+      "tb-w1-wall": {
+        "actorId": "tb-w1",
+        "endMs": 1179,
+        "puckId": null,
+        "startMs": 0,
+      },
+      "tb-w2-wall": {
+        "actorId": "tb-w2",
+        "endMs": 3288,
+        "puckId": null,
+        "startMs": 2455,
+      },
+    },
+  },
   "starter-game-3v3-cross-ice": {
     "durationMs": 3000,
     "poses": [
@@ -4065,6 +4425,146 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
       },
     },
   },
+  "starter-skate-2v1-net-play-behind-net": {
+    "durationMs": 6693,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "np-d": {
+            "x": 30,
+            "y": 36,
+          },
+          "np-f1": {
+            "x": 4,
+            "y": 42.5,
+          },
+          "np-f2": {
+            "x": 36,
+            "y": 52,
+          },
+          "np-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+        },
+        "pucks": {},
+      },
+      {
+        "atMs": 2293,
+        "players": {
+          "np-d": {
+            "x": 24,
+            "y": 50,
+          },
+          "np-f1": {
+            "x": 20,
+            "y": 56,
+          },
+          "np-f2": {
+            "x": 36,
+            "y": 52,
+          },
+          "np-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+        },
+        "pucks": {
+          "playback-puck-np-f1-carry": {
+            "x": 22,
+            "y": 56,
+          },
+        },
+      },
+      {
+        "atMs": 3293,
+        "players": {
+          "np-d": {
+            "x": 24,
+            "y": 50,
+          },
+          "np-f1": {
+            "x": 20,
+            "y": 56,
+          },
+          "np-f2": {
+            "x": 36,
+            "y": 52,
+          },
+          "np-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+        },
+        "pucks": {
+          "playback-puck-np-f1-carry": {
+            "x": 30,
+            "y": 53,
+          },
+        },
+      },
+      {
+        "atMs": 3693,
+        "players": {
+          "np-d": {
+            "x": 24,
+            "y": 50,
+          },
+          "np-f1": {
+            "x": 20,
+            "y": 56,
+          },
+          "np-f2": {
+            "x": 36,
+            "y": 52,
+          },
+          "np-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+        },
+        "pucks": {
+          "playback-puck-np-f1-carry": {
+            "x": 29,
+            "y": 47,
+          },
+        },
+      },
+    ],
+    "strokes": {
+      "np-d-route": {
+        "actorId": "np-d",
+        "endMs": 821,
+        "puckId": null,
+        "startMs": 0,
+      },
+      "np-f1-carry": {
+        "actorId": "np-f1",
+        "endMs": 1893,
+        "puckId": "playback-puck-np-f1-carry",
+        "startMs": 0,
+      },
+      "np-f2-swap": {
+        "actorId": "np-f2",
+        "endMs": 6693,
+        "puckId": null,
+        "startMs": 3693,
+      },
+      "np-pass": {
+        "actorId": "np-f1",
+        "endMs": 2893,
+        "puckId": "playback-puck-np-f1-carry",
+        "startMs": 2293,
+      },
+      "np-shot": {
+        "actorId": "np-f2",
+        "endMs": 3893,
+        "puckId": "playback-puck-np-f1-carry",
+        "startMs": 3293,
+      },
+    },
+  },
   "starter-skate-around-the-horn": {
     "durationMs": 3732,
     "poses": [
@@ -4711,6 +5211,165 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
         "endMs": 6131,
         "puckId": "playback-puck-br-s1-route",
         "startMs": 5531,
+      },
+    },
+  },
+  "starter-skate-chaos-passing": {
+    "durationMs": 2179,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "cp-a1": {
+            "x": 24,
+            "y": 20,
+          },
+          "cp-a2": {
+            "x": 50,
+            "y": 14,
+          },
+          "cp-b1": {
+            "x": 30,
+            "y": 46,
+          },
+          "cp-b2": {
+            "x": 56,
+            "y": 40,
+          },
+          "cp-c1": {
+            "x": 22,
+            "y": 70,
+          },
+          "cp-c2": {
+            "x": 50,
+            "y": 66,
+          },
+        },
+        "pucks": {},
+      },
+      {
+        "atMs": 400,
+        "players": {
+          "cp-a1": {
+            "x": 24,
+            "y": 20,
+          },
+          "cp-a2": {
+            "x": 50,
+            "y": 14,
+          },
+          "cp-b1": {
+            "x": 30,
+            "y": 46,
+          },
+          "cp-b2": {
+            "x": 56,
+            "y": 40,
+          },
+          "cp-c1": {
+            "x": 22,
+            "y": 70,
+          },
+          "cp-c2": {
+            "x": 50,
+            "y": 66,
+          },
+        },
+        "pucks": {
+          "playback-puck-cp-pass-a": {
+            "x": 39,
+            "y": 16.3,
+          },
+          "playback-puck-cp-pass-b": {
+            "x": 45,
+            "y": 42.3,
+          },
+          "playback-puck-cp-pass-c": {
+            "x": 38.7,
+            "y": 67.7,
+          },
+        },
+      },
+      {
+        "atMs": 1000,
+        "players": {
+          "cp-a1": {
+            "x": 24,
+            "y": 20,
+          },
+          "cp-a2": {
+            "x": 50,
+            "y": 14,
+          },
+          "cp-b1": {
+            "x": 30,
+            "y": 46,
+          },
+          "cp-b2": {
+            "x": 56,
+            "y": 40,
+          },
+          "cp-c1": {
+            "x": 31.2,
+            "y": 75.7,
+          },
+          "cp-c2": {
+            "x": 50,
+            "y": 66,
+          },
+        },
+        "pucks": {
+          "playback-puck-cp-pass-a": {
+            "x": 44,
+            "y": 15,
+          },
+          "playback-puck-cp-pass-b": {
+            "x": 50,
+            "y": 41,
+          },
+          "playback-puck-cp-pass-c": {
+            "x": 44,
+            "y": 67,
+          },
+        },
+      },
+    ],
+    "strokes": {
+      "cp-a2-route": {
+        "actorId": "cp-a2",
+        "endMs": 2179,
+        "puckId": null,
+        "startMs": 1000,
+      },
+      "cp-b2-route": {
+        "actorId": "cp-b2",
+        "endMs": 2118,
+        "puckId": null,
+        "startMs": 1000,
+      },
+      "cp-c1-route": {
+        "actorId": "cp-c1",
+        "endMs": 1454,
+        "puckId": null,
+        "startMs": 400,
+      },
+      "cp-pass-a": {
+        "actorId": "cp-a1",
+        "endMs": 600,
+        "puckId": "playback-puck-cp-pass-a",
+        "startMs": 0,
+      },
+      "cp-pass-b": {
+        "actorId": "cp-b1",
+        "endMs": 600,
+        "puckId": "playback-puck-cp-pass-b",
+        "startMs": 0,
+      },
+      "cp-pass-c": {
+        "actorId": "cp-c1",
+        "endMs": 600,
+        "puckId": "playback-puck-cp-pass-c",
+        "startMs": 0,
       },
     },
   },
