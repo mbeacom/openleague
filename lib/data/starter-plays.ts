@@ -2648,4 +2648,102 @@ export const STARTER_PLAYS: readonly StarterPlay[] = [
             area: { kind: "zone-left" },
         },
     },
+    // A common youth station game; description and diagram written for this pack.
+    {
+        id: "starter-skate-chaos-passing",
+        name: "Chaos Passing",
+        description:
+            "Skaters pair up and pass back and forth while moving anywhere in one zone, with every other pair doing the same, so the ice is crowded and always moving. Nobody stands still. After a few minutes, move the cones in to shrink the space; pull them back out if too many passes go astray. Teach: heads up, pass to where your partner is going, call for the puck, and skate to open ice after every pass. 7 min.",
+        focus: "skaters",
+        goalies: "none",
+        ageGroups: ["u8", "u10"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [
+                player("cp-a1", "A", 24, 20),
+                player("cp-a2", "A", 50, 14),
+                player("cp-b1", "B", 30, 46),
+                player("cp-b2", "B", 56, 40),
+                player("cp-c1", "C", 22, 70),
+                player("cp-c2", "C", 50, 66),
+            ],
+            drawings: [
+                pass("cp-pass-a", [29, 19], [44, 15]),
+                skate("cp-a2-route", [54, 18], [64, 28]),
+                pass("cp-pass-b", [35, 45], [50, 41]),
+                skate("cp-b2-route", [60, 44], [66, 56]),
+                pass("cp-pass-c", [28, 69], [44, 67]),
+                skate("cp-c1-route", [26, 74], [38, 78]),
+            ],
+            equipment: [cone("cp-cone1", 70, 12), cone("cp-cone2", 70, 42.5), cone("cp-cone3", 70, 73), pucks("cp-pucks", 8, 8)],
+            annotations: [note("cp-note", "Move cones in", 30, 6, "#000000", 4)],
+            area: { kind: "zone-left" },
+        },
+    },
+    // A common 2-on-1 net-front drill for defenders; description and diagram written for this pack.
+    {
+        id: "starter-skate-2v1-net-play-behind-net",
+        name: "2v1 Net Play: Behind the Net",
+        description:
+            "A 2-on-1 around the net for defenders. One forward starts behind the net with the pucks, a second forward waits in front, and a defender sets up between them. On the whistle the forward behind the net grabs a puck and attacks the front, and the two forwards work to score while the defender breaks it up. On the next whistle the forwards swap spots and go again. Teach: defender stays goal-side, stick in the passing lane, eyes on both forwards. 8–10 min.",
+        focus: "skaters",
+        goalies: "required",
+        ageGroups: ["u8", "u10", "u12"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [
+                goalie("np-g", 17, 42.5),
+                player("np-f1", "F1", 4, 42.5),
+                player("np-f2", "F2", 36, 52),
+                player("np-d", "D", 30, 36, "them"),
+            ],
+            drawings: [
+                carry("np-f1-carry", [6, 48], [10, 56], [20, 56]),
+                pass("np-pass", [22, 56], [30, 53]),
+                shot("np-shot", [34, 49], [24, 45]),
+                opponentRoute("np-d-route", [28, 41], [24, 50]),
+                skate("np-f2-swap", [36, 46], [24, 30], [8, 30]),
+            ],
+            equipment: [leftNet("np-net"), pucks("np-pucks", 4, 52), cone("np-cone1", 11, 24), cone("np-cone2", 11, 61)],
+            annotations: [],
+            area: { kind: "zone-left" },
+        },
+    },
+    // A common 3-on-2 with wall outlets; description and diagram written for this pack.
+    {
+        id: "starter-game-3v2-board-outlets",
+        name: "3v2 with Board Outlets",
+        description:
+            "A 3-on-2 in one zone with outlets for the defense. Three forwards attack two defenders and a goalie, and two more defenders wait on the boards near the blue line. When the defense wins the puck they pass it to an outlet on the wall to end the rep. Outlets may only skate along the boards. Teach: defenders win the puck, then look up; outlets stay ready for the pass and get open on the wall, in front of or behind the nearest forward. 8–10 min.",
+        focus: "team",
+        goalies: "required",
+        ageGroups: ["u8", "u10"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [
+                goalie("tb-g", 17, 42.5),
+                coach("tb-c", 70, 42.5),
+                player("tb-f1", "F1", 48, 20),
+                player("tb-f2", "F2", 54, 42.5),
+                player("tb-f3", "F3", 48, 66),
+                player("tb-d1", "D1", 34, 30, "them"),
+                player("tb-d2", "D2", 32, 56, "them"),
+                player("tb-w1", "W", 66, 8, "them"),
+                player("tb-w2", "W", 66, 77, "them"),
+            ],
+            drawings: [
+                pass("tb-pass-feed", [65, 42.5], [60.5, 42.5]),
+                carry("tb-f2-carry", [50, 40], [40, 36]),
+                pass("tb-pass-f1", [40, 34], [43, 26]),
+                shot("tb-shot", [46, 24], [24, 40]),
+                opponentRoute("tb-d2-route", [30, 60], [26, 66]),
+                pass("tb-pass-outlet", [30, 66], [60, 76]),
+                opponentRoute("tb-w2-wall", [60, 78], [50, 78]),
+                opponentRoute("tb-w1-wall", [60, 8], [46, 6]),
+            ],
+            equipment: [leftNet("tb-net"), pucks("tb-pucks", 70, 30)],
+            annotations: [note("tb-note", "Outlets: wall only", 4, 83, "#000000", 4)],
+            area: { kind: "zone-left" },
+        },
+    },
 ];
