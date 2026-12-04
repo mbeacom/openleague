@@ -404,6 +404,214 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
       },
     },
   },
+  "starter-game-2v2-outlets": {
+    "durationMs": 3612,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "tw-a1": {
+            "x": 93,
+            "y": 48,
+          },
+          "tw-a2": {
+            "x": 108,
+            "y": 36,
+          },
+          "tw-c1": {
+            "x": 80,
+            "y": 42.5,
+          },
+          "tw-c2": {
+            "x": 120,
+            "y": 42.5,
+          },
+          "tw-g1": {
+            "x": 100,
+            "y": 13,
+          },
+          "tw-g2": {
+            "x": 100,
+            "y": 72,
+          },
+          "tw-o1": {
+            "x": 96,
+            "y": 34,
+          },
+          "tw-o2": {
+            "x": 108,
+            "y": 56,
+          },
+        },
+        "pucks": {},
+      },
+      {
+        "atMs": 1000,
+        "players": {
+          "tw-a1": {
+            "x": 100,
+            "y": 60,
+          },
+          "tw-a2": {
+            "x": 108,
+            "y": 36,
+          },
+          "tw-c1": {
+            "x": 80,
+            "y": 42.5,
+          },
+          "tw-c2": {
+            "x": 120,
+            "y": 42.5,
+          },
+          "tw-g1": {
+            "x": 100,
+            "y": 13,
+          },
+          "tw-g2": {
+            "x": 100,
+            "y": 72,
+          },
+          "tw-o1": {
+            "x": 96,
+            "y": 34,
+          },
+          "tw-o2": {
+            "x": 108,
+            "y": 56,
+          },
+        },
+        "pucks": {
+          "playback-puck-tw-pass-out": {
+            "x": 86,
+            "y": 40.5,
+          },
+        },
+      },
+      {
+        "atMs": 2012,
+        "players": {
+          "tw-a1": {
+            "x": 100,
+            "y": 60,
+          },
+          "tw-a2": {
+            "x": 108,
+            "y": 36,
+          },
+          "tw-c1": {
+            "x": 80,
+            "y": 42.5,
+          },
+          "tw-c2": {
+            "x": 120,
+            "y": 42.5,
+          },
+          "tw-g1": {
+            "x": 100,
+            "y": 13,
+          },
+          "tw-g2": {
+            "x": 100,
+            "y": 72,
+          },
+          "tw-o1": {
+            "x": 96,
+            "y": 34,
+          },
+          "tw-o2": {
+            "x": 108,
+            "y": 56,
+          },
+        },
+        "pucks": {
+          "playback-puck-tw-pass-out": {
+            "x": 101,
+            "y": 54,
+          },
+        },
+      },
+      {
+        "atMs": 3012,
+        "players": {
+          "tw-a1": {
+            "x": 100,
+            "y": 60,
+          },
+          "tw-a2": {
+            "x": 108,
+            "y": 36,
+          },
+          "tw-c1": {
+            "x": 80,
+            "y": 42.5,
+          },
+          "tw-c2": {
+            "x": 120,
+            "y": 42.5,
+          },
+          "tw-g1": {
+            "x": 100,
+            "y": 13,
+          },
+          "tw-g2": {
+            "x": 100,
+            "y": 72,
+          },
+          "tw-o1": {
+            "x": 96,
+            "y": 34,
+          },
+          "tw-o2": {
+            "x": 108,
+            "y": 64,
+          },
+        },
+        "pucks": {
+          "playback-puck-tw-o2-carry": {
+            "x": 106.9,
+            "y": 65.7,
+          },
+          "playback-puck-tw-pass-out": {
+            "x": 101,
+            "y": 54,
+          },
+        },
+      },
+    ],
+    "strokes": {
+      "tw-a1-back": {
+        "actorId": "tw-a1",
+        "endMs": 717,
+        "puckId": null,
+        "startMs": 0,
+      },
+      "tw-o2-carry": {
+        "actorId": "tw-o2",
+        "endMs": 2612,
+        "puckId": "playback-puck-tw-o2-carry",
+        "startMs": 2012,
+      },
+      "tw-pass-back": {
+        "actorId": "tw-c1",
+        "endMs": 1612,
+        "puckId": "playback-puck-tw-pass-out",
+        "startMs": 1000,
+      },
+      "tw-pass-out": {
+        "actorId": "tw-o1",
+        "endMs": 600,
+        "puckId": "playback-puck-tw-pass-out",
+        "startMs": 0,
+      },
+      "tw-shot": {
+        "actorId": "tw-o2",
+        "endMs": 3612,
+        "puckId": "playback-puck-tw-o2-carry",
+        "startMs": 3012,
+      },
+    },
+  },
   "starter-game-3-offense-vs-2-defense": {
     "durationMs": 2706,
     "poses": [
@@ -4565,6 +4773,49 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
       },
     },
   },
+  "starter-skate-abcs-knee-drops": {
+    "durationMs": 5250,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "ak-s1": {
+            "x": 14,
+            "y": 8,
+          },
+          "ak-s2": {
+            "x": 14,
+            "y": 22,
+          },
+          "ak-s3": {
+            "x": 14,
+            "y": 36,
+          },
+        },
+        "pucks": {},
+      },
+    ],
+    "strokes": {
+      "ak-backward": {
+        "actorId": "ak-s2",
+        "endMs": 5250,
+        "puckId": null,
+        "startMs": 0,
+      },
+      "ak-forward": {
+        "actorId": "ak-s1",
+        "endMs": 3500,
+        "puckId": null,
+        "startMs": 0,
+      },
+      "ak-puck": {
+        "actorId": "ak-s3",
+        "endMs": 4200,
+        "puckId": "playback-puck-ak-puck",
+        "startMs": 0,
+      },
+    },
+  },
   "starter-skate-around-the-horn": {
     "durationMs": 3732,
     "poses": [
@@ -8251,6 +8502,109 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
         "endMs": 3333,
         "puckId": null,
         "startMs": 0,
+      },
+    },
+  },
+  "starter-skate-push-pull-shooting": {
+    "durationMs": 3482,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "pp-a": {
+            "x": 64,
+            "y": 20,
+          },
+          "pp-b": {
+            "x": 64,
+            "y": 65,
+          },
+          "pp-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+        },
+        "pucks": {},
+      },
+      {
+        "atMs": 2815,
+        "players": {
+          "pp-a": {
+            "x": 38,
+            "y": 22,
+          },
+          "pp-b": {
+            "x": 40,
+            "y": 52,
+          },
+          "pp-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+        },
+        "pucks": {
+          "playback-puck-pp-a-push": {
+            "x": 36.2,
+            "y": 22.9,
+          },
+          "playback-puck-pp-b-pull": {
+            "x": 38.8,
+            "y": 50.4,
+          },
+        },
+      },
+      {
+        "atMs": 2882,
+        "players": {
+          "pp-a": {
+            "x": 38,
+            "y": 22,
+          },
+          "pp-b": {
+            "x": 40,
+            "y": 52,
+          },
+          "pp-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+        },
+        "pucks": {
+          "playback-puck-pp-a-push": {
+            "x": 36.2,
+            "y": 24.8,
+          },
+          "playback-puck-pp-b-pull": {
+            "x": 38.8,
+            "y": 50.4,
+          },
+        },
+      },
+    ],
+    "strokes": {
+      "pp-a-push": {
+        "actorId": "pp-a",
+        "endMs": 2415,
+        "puckId": "playback-puck-pp-a-push",
+        "startMs": 0,
+      },
+      "pp-a-shot": {
+        "actorId": "pp-a",
+        "endMs": 3415,
+        "puckId": "playback-puck-pp-a-push",
+        "startMs": 2815,
+      },
+      "pp-b-pull": {
+        "actorId": "pp-b",
+        "endMs": 2482,
+        "puckId": "playback-puck-pp-b-pull",
+        "startMs": 0,
+      },
+      "pp-b-shot": {
+        "actorId": "pp-b",
+        "endMs": 3482,
+        "puckId": "playback-puck-pp-b-pull",
+        "startMs": 2882,
       },
     },
   },

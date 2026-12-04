@@ -2746,4 +2746,82 @@ export const STARTER_PLAYS: readonly StarterPlay[] = [
             area: { kind: "zone-left" },
         },
     },
+    // Push/Pull Shooting, ABCs: Knee Drops and Duck Walk, and 2v2 with Outlets
+    // credit the USA Hockey 8U station practice plans; their descriptions and
+    // diagrams are written for this pack.
+    {
+        id: "starter-skate-push-pull-shooting",
+        name: "Push/Pull Shooting",
+        description:
+            "One move, then a quick shot. Two lines wait at the blue line with pucks, and a cone in each lane stands in for a defender. Each skater carries at the cone, then pushes the puck wide around the outside or pulls it across to the inside, skates into the space that opens and shoots right away. Alternate lines; shooters join the other line. Teach: eyes up to read the cone, move the puck before you reach it, shoot as soon as you're open. 9 min.",
+        focus: "skaters",
+        goalies: "required",
+        ageGroups: ["u8", "u10"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [goalie("pp-g", 17, 42.5), player("pp-a", "A", 64, 20), player("pp-b", "B", 64, 65)],
+            drawings: [
+                carry("pp-a-push", [60, 22], [48, 17], [38, 22]),
+                shot("pp-a-shot", [37, 24], [23, 39]),
+                carry("pp-b-pull", [60, 63], [48, 62], [40, 52]),
+                shot("pp-b-shot", [39, 50], [24, 45]),
+            ],
+            equipment: [leftNet("pp-net"), cone("pp-cone-top", 44, 26), cone("pp-cone-bottom", 44, 59), pucks("pp-pucks", 66, 42.5)],
+            annotations: [note("pp-note", "Push or pull to open ice", 4, 83, "#000000", 4)],
+            area: { kind: "zone-left" },
+        },
+    },
+    {
+        id: "starter-skate-abcs-knee-drops",
+        name: "ABCs: Knee Drops and Duck Walk",
+        description:
+            "Athletic ABCs in lanes across one quarter of the ice. Skaters go down and back in their lane as the coach calls each skill: drop to both knees and pop up, skating forward, then backward; drop to one knee and up, alternating knees, forward, then backward; then duck walk around the cones. Repeat it all carrying a puck. Goalies can run this station too. Teach: head and chest up, get up fast, stride right away. 8 min.",
+        focus: "skaters",
+        goalies: "optional",
+        ageGroups: ["u6", "u8", "u10"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [player("ak-s1", "S1", 14, 8), player("ak-s2", "S2", 14, 22), player("ak-s3", "S3", 14, 36)],
+            drawings: [
+                skate("ak-forward", [20, 8], [62, 8]),
+                backskate("ak-backward", [20, 22], [62, 22]),
+                carry("ak-puck", [20, 36], [62, 36]),
+            ],
+            equipment: [cone("ak-cone1", 68, 8), cone("ak-cone2", 68, 22), cone("ak-cone3", 68, 36)],
+            annotations: [note("ak-note", "Drop, up, go", 30, 15, "#000000", 4)],
+            area: { kind: "zone-left-top" },
+        },
+    },
+    {
+        id: "starter-game-2v2-outlets",
+        name: "2v2 with Outlets",
+        description:
+            "Two on two across the ice, with a goalie in a net against each side boards and a coach on each side as an outlet. When the defending pair wins the puck, one of them must pass it to a coach and get it back before they can attack, so every change of possession starts with a pass. Short shifts, then the next pairs go. Teach: win the puck, find the coach, get open for the return; the pair that lost it gets between the puck and their net. 8 min.",
+        focus: "team",
+        goalies: "required",
+        ageGroups: ["u8", "u10"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [
+                goalie("tw-g1", 100, 13),
+                goalie("tw-g2", 100, 72),
+                coach("tw-c1", 80, 42.5),
+                coach("tw-c2", 120, 42.5),
+                player("tw-a1", "A1", 93, 48),
+                player("tw-a2", "A2", 108, 36),
+                player("tw-o1", "O1", 96, 34, "them"),
+                player("tw-o2", "O2", 108, 56, "them"),
+            ],
+            drawings: [
+                pass("tw-pass-out", [93, 37], [86, 40.5]),
+                pass("tw-pass-back", [85, 45], [101, 54]),
+                carry("tw-o2-carry", [110, 61], [108, 64]),
+                shot("tw-shot", [108, 64], [104, 67]),
+                skate("tw-a1-back", [95, 53], [100, 60]),
+            ],
+            equipment: [smallNet("tw-net-top", 100, 6, 270), smallNet("tw-net-bottom", 100, 79, 90), pucks("tw-pucks", 122, 20)],
+            annotations: [],
+            area: { kind: "zone-neutral" },
+        },
+    },
 ];
