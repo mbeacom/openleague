@@ -1,6 +1,6 @@
 "use client";
 
-/** Read-only preview of a plan being imported: header, station-grouped drills with diagram thumbnails, and blocks. */
+/** Read-only preview of a plan being imported: header, station-grouped drills with diagram thumbnails and descriptions, and blocks. */
 
 import { useMemo } from "react";
 import { Box, Paper, Stack, Typography } from "@mui/material";
@@ -127,6 +127,11 @@ export function PlanPreview({
                                                     <Typography variant="body2" color="text.secondary" sx={{ whiteSpace: "pre-line" }}>
                                                         {`${play.instructions ? `${timing} · ${play.instructions}` : timing}${runBy(play.staff)}`}
                                                     </Typography>
+                                                    {play.description && (
+                                                        <Typography variant="body2" sx={{ mt: 0.5, whiteSpace: "pre-line", overflowWrap: "anywhere" }}>
+                                                            {play.description}
+                                                        </Typography>
+                                                    )}
                                                     {gear && (
                                                         <Typography variant="body2" color="text.secondary">
                                                             {gear}

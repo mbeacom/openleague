@@ -178,3 +178,30 @@ describe("PlanPreview: equipment (practice equipment spec R5)", () => {
         expect(screen.getByText("Equipment: Cones ×3")).toBeInTheDocument();
     });
 });
+
+describe("PlanPreview: drill descriptions", () => {
+    it("shows each drill's description under its timing, and nothing for a drill without one", () => {
+        const plan = serializePlan(
+            {
+                title: "Friday Mites",
+                durationMinutes: 20,
+                date: null,
+                startTime: null,
+                drills: [
+                    { sequence: 0, duration: 10, runsWithPrevious: false, instructions: null, name: "Keep-Away", description: "Protect your puck inside the circle.", playData: createEmptyPlayData() },
+                    { sequence: 1, duration: 10, runsWithPrevious: false, instructions: "Short shifts", name: "Cross-Ice", description: null, playData: createEmptyPlayData() },
+                ],
+            },
+            "openleague-static",
+            NOW,
+        );
+        render(
+            <ThemeProvider theme={createTheme()}>
+                <PlanPreview plan={plan} />
+            </ThemeProvider>,
+        );
+        expect(screen.getByText("Protect your puck inside the circle.")).toBeInTheDocument();
+        expect(screen.getByText("10 min · Short shifts")).toBeInTheDocument();
+        expect(screen.getAllByText(/Protect your puck/)).toHaveLength(1);
+    });
+});
