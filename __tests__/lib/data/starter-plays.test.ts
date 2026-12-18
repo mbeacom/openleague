@@ -240,6 +240,9 @@ describe("Starter play ice areas", () => {
         "starter-skate-push-pull-shooting": "zone-left",
         "starter-skate-abcs-knee-drops": "zone-left-top",
         "starter-game-2v2-outlets": "zone-neutral",
+        "starter-skate-king-of-the-circle": "zone-left-top",
+        "starter-skate-hungry-hippos": "zone-left",
+        "starter-game-2v2-joker": "zone-left",
     };
 
     it("gives the obvious set plays an explicit area and leaves full-ice drills unset", () => {
@@ -352,10 +355,10 @@ describe("Starter drill tags", () => {
         }
     });
 
-    it("ships forty-nine skater drills, seven games and 92 starters in all", () => {
-        expect(STARTER_PLAYS.filter((p) => p.id.startsWith("starter-skate-")).map((p) => p.focus)).toEqual(Array(49).fill("skaters"));
-        expect(STARTER_PLAYS.filter((p) => p.id.startsWith("starter-game-")).map((p) => p.focus)).toEqual(Array(7).fill("team"));
-        expect(STARTER_PLAYS).toHaveLength(92);
+    it("ships fifty-one skater drills, eight games and 95 starters in all", () => {
+        expect(STARTER_PLAYS.filter((p) => p.id.startsWith("starter-skate-")).map((p) => p.focus)).toEqual(Array(51).fill("skaters"));
+        expect(STARTER_PLAYS.filter((p) => p.id.startsWith("starter-game-")).map((p) => p.focus)).toEqual(Array(8).fill("team"));
+        expect(STARTER_PLAYS).toHaveLength(95);
     });
 
     it("puts every small-area drill on a quarter-ice or zone preset", () => {
@@ -503,7 +506,7 @@ describe("Mite circle game, edge ABCs and Around the Horn", () => {
     const nets = (id: string) => find(id).playData.equipment.filter((e) => e.kind === "net").map((n) => [n.position.x, n.position.y]);
 
     it("adds the three drills in the plan's order, before the second Mite plan's drills", () => {
-        expect(STARTER_PLAYS.slice(-25, -22).map((p) => p.name)).toEqual(["Circle Scoring Game", "Skating Edge Control (ABCs)", "Around the Horn"]);
+        expect(STARTER_PLAYS.slice(-28, -25).map((p) => p.name)).toEqual(["Circle Scoring Game", "Skating Edge Control (ABCs)", "Around the Horn"]);
     });
 
     it("plays the circle scoring game on one circle, its net on the goal line beside it, against one goalie and one defender", () => {
@@ -541,7 +544,7 @@ describe("Mite pre-game warm-up, 8U stations and 3-on-2", () => {
     const nets = (id: string) => find(id).playData.equipment.filter((e) => e.kind === "net").map((n) => [n.position.x, n.position.y]);
 
     it("adds the four drills in the plan's order, before the third Mite plan's drills", () => {
-        expect(STARTER_PLAYS.slice(-22, -18).map((p) => p.name)).toEqual(["Pre-Game Warm-Up", "Shooting Technique", "1v1 Angling", "3 Offense vs. 2 Defense"]);
+        expect(STARTER_PLAYS.slice(-25, -21).map((p) => p.name)).toEqual(["Pre-Game Warm-Up", "Shooting Technique", "1v1 Angling", "3 Offense vs. 2 Defense"]);
     });
 
     it("warms one goalie up with one shot per skater from two lines", () => {
@@ -583,7 +586,7 @@ describe("Mite backward cross-overs, offense-defense-out and puck stack races", 
     const kinds = (id: string, kind: string) => find(id).playData.equipment.filter((e) => e.kind === kind);
 
     it("adds the three new drills in the plan's order", () => {
-        expect(STARTER_PLAYS.slice(-18, -15).map((p) => p.name)).toEqual(["Backward Cross-Overs", "Offense, Defense, Out", "Puck Stack Races"]);
+        expect(STARTER_PLAYS.slice(-21, -18).map((p) => p.name)).toEqual(["Backward Cross-Overs", "Offense, Defense, Out", "Puck Stack Races"]);
     });
 
     it("maps the plan's opening drill to the existing Trucks and Trailers rather than adding a copy", () => {
@@ -623,7 +626,7 @@ describe("Mite rondo, Own the Middle and Pit Support drills", () => {
     const kinds = (id: string, kind: string) => find(id).playData.equipment.filter((e) => e.kind === kind);
 
     it("adds the three new drills in the plan's order, before the fifth Mite plan's drills", () => {
-        expect(STARTER_PLAYS.slice(-15, -12).map((p) => p.name)).toEqual(["Rondo Circle Keep Away", "Own the Middle", "Pit Support"]);
+        expect(STARTER_PLAYS.slice(-18, -15).map((p) => p.name)).toEqual(["Rondo Circle Keep Away", "Own the Middle", "Pit Support"]);
     });
 
     it("maps the plan's warm-up to the existing In and Out of Circles rather than adding a copy", () => {
@@ -665,7 +668,7 @@ describe("Mite Nobles 2v2, Edges Around Sticks and Backwards Freeze Tag drills",
     const actions = (id: string, action: string) => find(id).playData.drawings.filter((d) => d.action === action);
 
     it("adds the three new drills in the plan's order", () => {
-        expect(STARTER_PLAYS.slice(-12, -9).map((p) => p.name)).toEqual(["Nobles 2v2", "Edges Around Sticks", "Backwards Freeze Tag"]);
+        expect(STARTER_PLAYS.slice(-15, -12).map((p) => p.name)).toEqual(["Nobles 2v2", "Edges Around Sticks", "Backwards Freeze Tag"]);
     });
 
     it("keeps Backwards Freeze Tag distinct from the partner Backward Tag", () => {
@@ -702,7 +705,7 @@ describe("Mite Transition Skate Angling and Net Push Relay Race drills", () => {
     const kinds = (id: string, kind: string) => find(id).playData.equipment.filter((e) => e.kind === kind);
 
     it("adds the two new drills in the plan's order", () => {
-        expect(STARTER_PLAYS.slice(-9, -7).map((p) => p.name)).toEqual(["Transition Skate Angling", "Net Push Relay Race"]);
+        expect(STARTER_PLAYS.slice(-12, -10).map((p) => p.name)).toEqual(["Transition Skate Angling", "Net Push Relay Race"]);
     });
 
     it("keeps Transition Skate Angling distinct from 1v1 Angling", () => {
@@ -727,7 +730,7 @@ describe("Mite Toilet Tag game", () => {
     const play = STARTER_PLAYS.find((p) => p.id === "starter-skate-toilet-tag");
 
     it("adds Toilet Tag after the earlier Mite plans' drills", () => {
-        expect(STARTER_PLAYS.at(-7)?.name).toBe("Toilet Tag");
+        expect(STARTER_PLAYS.at(-10)?.name).toBe("Toilet Tag");
     });
 
     it("keeps Toilet Tag distinct from the backward-skating tag games", () => {
@@ -753,7 +756,7 @@ describe("Mite Chaos Passing, 2v1 net play and 3v2 with board outlets", () => {
     const goalies = (id: string) => find(id).playData.players.filter((p) => p.role === "G").length;
 
     it("adds the three drills in the plan's order, at the end of the pack", () => {
-        expect(STARTER_PLAYS.slice(-6, -3).map((p) => p.name)).toEqual(["Chaos Passing", "2v1 Net Play: Behind the Net", "3v2 with Board Outlets"]);
+        expect(STARTER_PLAYS.slice(-9, -6).map((p) => p.name)).toEqual(["Chaos Passing", "2v1 Net Play: Behind the Net", "3v2 with Board Outlets"]);
     });
 
     it("runs Chaos Passing as passing pairs in one zone, no goalie or net, with cones to shrink the space", () => {
@@ -793,8 +796,8 @@ describe("Mite Push/Pull Shooting, knee-drop ABCs and 2v2 with outlets", () => {
     const goalies = (id: string) => find(id).playData.players.filter((p) => p.role === "G").length;
     const kinds = (id: string, kind: string) => find(id).playData.equipment.filter((e) => e.kind === kind);
 
-    it("adds the three drills last, in the order the practice runs them", () => {
-        expect(STARTER_PLAYS.slice(-3).map((p) => p.name)).toEqual(["Push/Pull Shooting", "ABCs: Knee Drops and Duck Walk", "2v2 with Outlets"]);
+    it("adds the three drills in the order the practice runs them, before the game-based drills", () => {
+        expect(STARTER_PLAYS.slice(-6, -3).map((p) => p.name)).toEqual(["Push/Pull Shooting", "ABCs: Knee Drops and Duck Walk", "2v2 with Outlets"]);
     });
 
     it("runs Push/Pull Shooting on one goalie, with a cone defender in each lane and one push and one pull", () => {
@@ -918,6 +921,9 @@ describe("Starter age groups (age-group templates R2)", () => {
         "starter-skate-push-pull-shooting": ["u8", "u10"],
         "starter-skate-abcs-knee-drops": ["u6", "u8", "u10"],
         "starter-game-2v2-outlets": ["u8", "u10"],
+        "starter-skate-king-of-the-circle": ["u8", "u10"],
+        "starter-skate-hungry-hippos": ["u6", "u8"],
+        "starter-game-2v2-joker": ["u8", "u10"],
     };
 
     it("tags every starter, leaving drills that suit every age untagged", () => {
@@ -935,5 +941,47 @@ describe("Starter age groups (age-group templates R2)", () => {
         for (const group of AGE_GROUPS) {
             expect(STARTER_PLAYS.some((p) => p.ageGroups.includes(group)), group).toBe(true);
         }
+    });
+});
+
+describe("8U game-based drills: King of the Circle, Hungry Hippos, 2v2 + Joker", () => {
+    const find = (id: string) => {
+        const play = STARTER_PLAYS.find((p) => p.id === id);
+        if (!play) throw new Error(`${id} is missing`);
+        return play;
+    };
+
+    it("adds the three drills with their tags", () => {
+        expect(Object.fromEntries([
+            "starter-skate-king-of-the-circle",
+            "starter-skate-hungry-hippos",
+            "starter-game-2v2-joker",
+        ].map((id) => [id, [find(id).name, find(id).focus, find(id).goalies]]))).toEqual({
+            "starter-skate-king-of-the-circle": ["King of the Circle", "skaters", "optional"],
+            "starter-skate-hungry-hippos": ["Hungry Hippos", "skaters", "optional"],
+            "starter-game-2v2-joker": ["2v2 + Joker", "team", "required"],
+        });
+    });
+
+    it("keeps every King of the Circle skater inside the faceoff circle", () => {
+        for (const p of find("starter-skate-king-of-the-circle").playData.players) {
+            expect(Math.hypot(p.position.x - 31, p.position.y - 21), p.id).toBeLessThanOrEqual(15);
+        }
+    });
+
+    it("gives Hungry Hippos a middle pile and a home for each team", () => {
+        const piles = find("starter-skate-hungry-hippos").playData.equipment.filter((e) => e.kind === "puckPile");
+        expect(piles.map((e) => e.id).sort()).toEqual(["hh-home-bottom", "hh-home-top", "hh-pile"]);
+    });
+
+    it("draws 2v2 + Joker as two pairs, one joker and a goalie on one net", () => {
+        const play = find("starter-game-2v2-joker");
+        const labels = play.playData.players.map((p) => p.label).sort();
+        expect(labels).toEqual(["C", "G", "J", "O1", "O2", "X1", "X2"]);
+        expect(play.playData.equipment.filter((e) => e.kind === "net")).toHaveLength(1);
+    });
+
+    it("adds the three drills last, in the order the practice runs them", () => {
+        expect(STARTER_PLAYS.slice(-3).map((p) => p.name)).toEqual(["King of the Circle", "Hungry Hippos", "2v2 + Joker"]);
     });
 });
