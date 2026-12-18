@@ -404,6 +404,108 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
       },
     },
   },
+  "starter-game-2v2-joker": {
+    "durationMs": 2693,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "jk-c": {
+            "x": 68,
+            "y": 76,
+          },
+          "jk-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+          "jk-j": {
+            "x": 60,
+            "y": 42.5,
+          },
+          "jk-o1": {
+            "x": 22,
+            "y": 12,
+          },
+          "jk-o2": {
+            "x": 25,
+            "y": 62,
+          },
+          "jk-x1": {
+            "x": 34,
+            "y": 24,
+          },
+          "jk-x2": {
+            "x": 40,
+            "y": 58,
+          },
+        },
+        "pucks": {},
+      },
+      {
+        "atMs": 1120,
+        "players": {
+          "jk-c": {
+            "x": 68,
+            "y": 76,
+          },
+          "jk-g": {
+            "x": 17,
+            "y": 42.5,
+          },
+          "jk-j": {
+            "x": 60,
+            "y": 42.5,
+          },
+          "jk-o1": {
+            "x": 22,
+            "y": 12,
+          },
+          "jk-o2": {
+            "x": 34.1,
+            "y": 68.6,
+          },
+          "jk-x1": {
+            "x": 34,
+            "y": 24,
+          },
+          "jk-x2": {
+            "x": 40,
+            "y": 58,
+          },
+        },
+        "pucks": {
+          "playback-puck-jk-o2-out": {
+            "x": 36,
+            "y": 69.2,
+          },
+          "playback-puck-jk-pass": {
+            "x": 35,
+            "y": 31,
+          },
+        },
+      },
+    ],
+    "strokes": {
+      "jk-o2-out": {
+        "actorId": "jk-o2",
+        "endMs": 2693,
+        "puckId": "playback-puck-jk-o2-out",
+        "startMs": 0,
+      },
+      "jk-pass": {
+        "actorId": "jk-x2",
+        "endMs": 720,
+        "puckId": "playback-puck-jk-pass",
+        "startMs": 0,
+      },
+      "jk-shot": {
+        "actorId": "jk-x1",
+        "endMs": 1720,
+        "puckId": "playback-puck-jk-pass",
+        "startMs": 1120,
+      },
+    },
+  },
   "starter-game-2v2-outlets": {
     "durationMs": 3612,
     "poses": [
@@ -6461,6 +6563,97 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
       },
     },
   },
+  "starter-skate-hungry-hippos": {
+    "durationMs": 4307,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "hh-o1": {
+            "x": 52,
+            "y": 67,
+          },
+          "hh-o2": {
+            "x": 37,
+            "y": 69,
+          },
+          "hh-o3": {
+            "x": 22,
+            "y": 65,
+          },
+          "hh-x1": {
+            "x": 52,
+            "y": 18,
+          },
+          "hh-x2": {
+            "x": 37,
+            "y": 16,
+          },
+          "hh-x3": {
+            "x": 22,
+            "y": 20,
+          },
+        },
+        "pucks": {},
+      },
+      {
+        "atMs": 1400,
+        "players": {
+          "hh-o1": {
+            "x": 52,
+            "y": 67,
+          },
+          "hh-o2": {
+            "x": 40,
+            "y": 50,
+          },
+          "hh-o3": {
+            "x": 22,
+            "y": 65,
+          },
+          "hh-x1": {
+            "x": 52,
+            "y": 18,
+          },
+          "hh-x2": {
+            "x": 40,
+            "y": 35,
+          },
+          "hh-x3": {
+            "x": 22,
+            "y": 20,
+          },
+        },
+        "pucks": {},
+      },
+    ],
+    "strokes": {
+      "hh-o-home": {
+        "actorId": "hh-o2",
+        "endMs": 4307,
+        "puckId": "playback-puck-hh-o-home",
+        "startMs": 1400,
+      },
+      "hh-o2-in": {
+        "actorId": "hh-o2",
+        "endMs": 1000,
+        "puckId": null,
+        "startMs": 0,
+      },
+      "hh-x-home": {
+        "actorId": "hh-x2",
+        "endMs": 4307,
+        "puckId": "playback-puck-hh-x-home",
+        "startMs": 1400,
+      },
+      "hh-x2-in": {
+        "actorId": "hh-x2",
+        "endMs": 1000,
+        "puckId": null,
+        "startMs": 0,
+      },
+    },
+  },
   "starter-skate-in-out-circles": {
     "durationMs": 1838,
     "poses": [
@@ -6712,6 +6905,53 @@ exports[`starter drills > matches the golden schedules and step poses 1`] = `
         "actorId": "kb-c",
         "endMs": 600,
         "puckId": "playback-puck-kb-pass",
+        "startMs": 0,
+      },
+    },
+  },
+  "starter-skate-king-of-the-circle": {
+    "durationMs": 1275,
+    "poses": [
+      {
+        "atMs": 0,
+        "players": {
+          "kc-1": {
+            "x": 21,
+            "y": 21,
+          },
+          "kc-2": {
+            "x": 41,
+            "y": 21,
+          },
+          "kc-3": {
+            "x": 31,
+            "y": 11,
+          },
+          "kc-4": {
+            "x": 31,
+            "y": 31,
+          },
+        },
+        "pucks": {},
+      },
+    ],
+    "strokes": {
+      "kc-1-carry": {
+        "actorId": "kc-1",
+        "endMs": 721,
+        "puckId": "playback-puck-kc-1-carry",
+        "startMs": 0,
+      },
+      "kc-2-carry": {
+        "actorId": "kc-2",
+        "endMs": 781,
+        "puckId": "playback-puck-kc-2-carry",
+        "startMs": 0,
+      },
+      "kc-3-out": {
+        "actorId": "kc-3",
+        "endMs": 1275,
+        "puckId": null,
         "startMs": 0,
       },
     },
