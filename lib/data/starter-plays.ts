@@ -2824,4 +2824,108 @@ export const STARTER_PLAYS: readonly StarterPlay[] = [
             area: { kind: "zone-neutral" },
         },
     },
+    // 8U game-based drills. King of the Circle follows the common "King or Queen
+    // of the Hill" puck-protection game; Hungry Hippos the widely used mite
+    // puck-race game; 2v2 + Joker the neutral-player small-area format.
+    // Descriptions are written for this pack.
+    {
+        id: "starter-skate-king-of-the-circle",
+        name: "King of the Circle",
+        description:
+            "Every skater in one faceoff circle with a puck (also called King or Queen of the Hill, or Knockout). Protect your own puck while poking other pucks out of the circle. In the classic version the last player with a puck wins; for 8U, a player whose puck leaves does five quick stops and starts outside the circle and comes straight back in, so nobody sits. Teach: puck in close, body between puck and stick, eyes up. Start at half speed as a warm-up. 6–8 min.",
+        focus: "skaters",
+        goalies: "optional",
+        ageGroups: ["u8", "u10"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [
+                player("kc-1", "1", 21, 21),
+                player("kc-2", "2", 41, 21),
+                player("kc-3", "3", 31, 11),
+                player("kc-4", "4", 31, 31),
+            ],
+            drawings: [
+                carry("kc-1-carry", [21, 27], [17, 33]),
+                carry("kc-2-carry", [41, 15], [46, 9]),
+                skate("kc-3-out", [37, 7], [52, 4]),
+            ],
+            equipment: [],
+            annotations: [],
+            area: { kind: "zone-left-top" },
+        },
+    },
+    {
+        id: "starter-skate-hungry-hippos",
+        name: "Hungry Hippos",
+        description:
+            "A pile of pucks in the middle of the zone and two teams, each with a home corner marked by cones. Skaters race in, bring one puck at a time back home, and once the middle is empty they may steal from the other home. Short rounds; the most pucks wins. Variations use a home cone or net per player, or turned-around nets as homes. Teach: quick starts, puck protection on the way home, and battling for loose pucks with stick and body. 6–8 min.",
+        focus: "skaters",
+        goalies: "optional",
+        ageGroups: ["u6", "u8"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [
+                player("hh-x1", "X1", 52, 18),
+                player("hh-x2", "X2", 37, 16),
+                player("hh-x3", "X3", 22, 20),
+                player("hh-o1", "O1", 52, 67, "them"),
+                player("hh-o2", "O2", 37, 69, "them"),
+                player("hh-o3", "O3", 22, 65, "them"),
+            ],
+            drawings: [
+                skate("hh-x2-in", [40, 23], [40, 35]),
+                carry("hh-x-home", [35, 38], [16, 16]),
+                skate("hh-o2-in", [40, 62], [40, 50]),
+                carry("hh-o-home", [35, 47], [16, 69]),
+            ],
+            equipment: [
+                pucks("hh-pile", 40, 42.5),
+                pucks("hh-home-top", 12, 12),
+                pucks("hh-home-bottom", 12, 73),
+                cone("hh-cone-1", 20, 6),
+                cone("hh-cone-2", 6, 20),
+                cone("hh-cone-3", 20, 79),
+                cone("hh-cone-4", 6, 65),
+            ],
+            annotations: [],
+            area: { kind: "zone-left" },
+        },
+    },
+    {
+        id: "starter-game-2v2-joker",
+        name: "2v2 + Joker",
+        description:
+            "Two on two in one zone with a goalie, plus a neutral joker who always plays for the team with the puck, so every attack is a 3-on-2. After a change of possession, the new team carries the puck past a cone line before attacking. Swap the joker every 90 seconds or after a goal. Progressions: everyone touches it before a shot, goals only off a pass, then a new puck after every goal. Teach: support the puck carrier, find the open player, defend the middle. 10–15 min.",
+        focus: "team",
+        goalies: "required",
+        ageGroups: ["u8", "u10"],
+        playData: {
+            version: PLAY_DATA_VERSION,
+            players: [
+                goalie("jk-g", 17, 42.5),
+                player("jk-x1", "X1", 34, 24),
+                player("jk-x2", "X2", 40, 58),
+                player("jk-o1", "O1", 22, 12, "them"),
+                player("jk-o2", "O2", 25, 62, "them"),
+                player("jk-j", "J", 60, 42.5),
+                coach("jk-c", 68, 76),
+            ],
+            drawings: [
+                pass("jk-pass", [40, 52], [35, 31]),
+                shot("jk-shot", [30, 28], [21, 36]),
+                carry("jk-o2-out", [28, 67], [54, 74]),
+                zoneLine("jk-cone-line", [50, 4], [50, 81]),
+            ],
+            equipment: [
+                leftNet("jk-net"),
+                cone("jk-cone-1", 50, 12),
+                cone("jk-cone-2", 50, 28),
+                cone("jk-cone-3", 50, 57),
+                cone("jk-cone-4", 50, 73),
+                pucks("jk-pucks", 72, 82),
+            ],
+            annotations: [],
+            area: { kind: "zone-left" },
+        },
+    },
 ];
